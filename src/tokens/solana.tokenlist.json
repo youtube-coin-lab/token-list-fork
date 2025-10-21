@@ -1,0 +1,9 @@
+{
+  "chainId": 101,
+  "address": "HQuE55tCwzXx5PLvFaQEG5oZaMuhwtvi9s5sLC3buKfU",
+  "symbol": "TUBE",
+  "name": "YouTubeCoin",
+  "decimals": 9,
+  "logoURI": "https://blue-deep-peafowl-370.mypinata.cloud/ipfs/bafybeibfq6ge64fxrsz5s6ttxpanb7snswkfxyj7cggyfux6srk7vamtgu/youtubecoin.png",
+  "tags": ["meme", "community"]
+}
